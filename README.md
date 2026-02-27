@@ -1,2 +1,2 @@
 # my-portfolio
-Create a portfolio utilizing various web dev techniques
+Create a personal portfolio utilizing various web dev concepts.  Currently developing basic site using bare HTML and CSS.
